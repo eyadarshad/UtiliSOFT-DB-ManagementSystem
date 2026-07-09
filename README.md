@@ -1,3 +1,5 @@
+<img width="1897" height="1080" alt="Screenshot 2025-05-21 172344" src="https://github.com/user-attachments/assets/fd6e56c2-e1b5-4b1d-9da0-247ea1f32b35" />
+
 # UtiliSOFT - Utility Store Management System
 
 Desktop application for managing utility store operations with role-based access control, inventory tracking, and sales management. Built with C++ and Qt.
