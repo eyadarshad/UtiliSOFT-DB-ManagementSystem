@@ -98,8 +98,4 @@ Or open `final.pro` in Qt Creator and build.
 
 ## License
 
-Educational use only.
-
----
-
-**Developed as part of university coursework demonstrating database management and GUI development.**
+MIT License. Built by [Eyad Arshad](https://github.com/eyadarshad).
